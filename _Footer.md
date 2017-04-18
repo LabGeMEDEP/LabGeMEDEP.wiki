@@ -1,0 +1,1 @@
+This Code Repository by [Laboratorio de Genética Molecular, Epigenética, Desarrollo y Evolución de Plantas](http://web.ecologia.unam.mx/index.php/personal?id=80) is licensed under a [GNU General Public License v3.0](https://github.com/LabGeMEDEP/LabGeMEDEP/blob/master/LICENSE).
