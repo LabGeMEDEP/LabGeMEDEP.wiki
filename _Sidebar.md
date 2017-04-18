@@ -1,5 +1,5 @@
 [[Home|Home]]   
 [[General Overview|General Overview]]   
 [[Project List|Project List]]   
-[[Resources|Resources]]
+[[Resources|Resources]]   
 [[HOWTO|HOWTO]]   
