@@ -9,6 +9,7 @@
 The BoolNetPerturb package adds functions to BoolNet for perturbing Boolean Regulatory Networks. This functions can be used for the study of biological systems. This package is capable of labeling states, simulating multiple knock-outs and over-expressions and simulating fixed and transient perturbations in the states and trajectory of a network. 
 
 ### Inputs 
+The inputs change depending on the function, see the documentation for more information.
 * Network in boolnet format
 * List of states
 * Type of perturbation (see functions)
@@ -17,6 +18,7 @@ The BoolNetPerturb package adds functions to BoolNet for perturbing Boolean Regu
 * Labelling rules
 
 ### Outputs
+The outputs change depending on the function, see the documentation for more information.
 * Simulations and attractors after a perturbation
 
 ### Functions (optional)
