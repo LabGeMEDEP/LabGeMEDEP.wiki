@@ -2,5 +2,4 @@
 [[General Overview|General Overview]]   
 [[Project List|Project List]]   
 [[Resources|Resources]]   
-[[HowTo|HOWTO]]   
-[[Formats|Formats]]
+[[HowTo|HOWTO]] and [[Formats|Formats]]
