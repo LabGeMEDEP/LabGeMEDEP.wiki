@@ -19,7 +19,8 @@ A mechanistic, integrative and system-level understanding of CD4+ T cell differe
 ## Related code
 **Wiki project**: _Link to project page in wiki_   
 **Code in project**:   
-* _Links to specific pieces of code_   
-* _Links to specific pieces of code_   
+* [[BoolNetPerturb|BoolNetPerturb]]   
+* [[Plot network attractor as fans|Plot-network-attractor-as-fans]]   
+* [[boolnet2networkx|boolnet2networkx]]   
 
 **Other (optional)**:   
