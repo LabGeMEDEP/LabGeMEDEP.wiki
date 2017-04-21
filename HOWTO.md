@@ -24,6 +24,8 @@ Note: other options exist like using the command line and git.
 
 ## Add a wiki page
 
+Check the [[basic writing and formatting syntax|https://help.github.com/articles/basic-writing-and-formatting-syntax/]].
+
 1. Go to the wiki.
 2. Press the green 'New page button'
 3. Add a title and content, you can use one of the [[existing formats|Formats]].
