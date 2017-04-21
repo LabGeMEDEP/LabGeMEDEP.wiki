@@ -15,23 +15,23 @@ Plot a state transition graph (directed tree) with fans.
 
 
 ### Inputs 
-G:      nx Digraph to plot
-root_size:  size of root nodes
-fan_radius: radius of fan
-spread:     spread of fan
-coloring:   algorithm for coloring
-    'layer':  the layer has the similar color
-              parent color + color_gradient + color_random,
-    'random': each fan has a random color
-color_gradient: change between fans color
-color_random:   random change between fans color
-cmap:       cmap to color grap.
-plot:       if true plots graphs, 
-            if string saves in file plot
+G:      nx Digraph to plot   
+root_size:  size of root nodes   
+fan_radius: radius of fan   
+spread:     spread of fan   
+coloring:   algorithm for coloring   
+    'layer':  the layer has the similar color   
+              parent color + color_gradient + color_random,   
+    'random': each fan has a random color   
+color_gradient: change between fans color   
+color_random:   random change between fans color   
+cmap:       cmap to color grap.   
+plot:       if true plots graphs,  
+            if string saves in file plot   
 
 ### Outputs
-G:      nx DiGraph with x, y, size and color attributes.
-plot:   matplotlib plot with attractor
+G:      nx DiGraph with x, y, size and color attributes.   
+plot:   matplotlib plot with attractor   
 
 ### Functions (optional)
 
