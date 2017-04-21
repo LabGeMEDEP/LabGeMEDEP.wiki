@@ -3,6 +3,8 @@
 **Project**: [[CD4+ T cells|CD4+ T cell]]    
 **Code**: [[BoolNetPerturb|https://github.com/mar-esther23/boolnet-perturb]]   
 **License**: [[GNU GPL v.3.0|https://github.com/LabGeMEDEP/LabGeMEDEP/blob/master/LICENSE]]   
+**Language (with version)**: R 3.3.3   
+**Dependencies**: BoolNet   
 
 
 ## Description
