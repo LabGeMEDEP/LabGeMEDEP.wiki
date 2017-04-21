@@ -16,23 +16,22 @@ Each member of the lab will have one folder in the repository with their project
 4. Document your code in the wiki.
 Note: other options exist like using the command line and git.
 
-## How to add a wiki page
+## Add a wiki page
 1. Go to the wiki.
 2. Press the green 'New page button'
-3. Add a title and content
+3. Add a title and content, you can use one of the existing formats.
 4. Save the new page
 5. Create links to the new page in the relevant sections.
 
-## How to create a folder
-If your folder was not added authomatically this is how you can create a new folder from the online github interface. Consider contacting the repository administrator or using other options like the command line and git.
+## Create a folder
+If your project folder was not added automatically you can create a new folder from the online github interface. Github cannot create empty folders from the online interface, so we will create a new folder with a 'README.md' in it. Consider contacting the repository administrator or using other options like the command line and git.
 1. Login to github and make sure you have permission to modify the repository.
 2. Go to the code section. 
-3. Press the 'Create new file' button.
-4. Github cannot create empty folders from the online interface, so we will create a new folder with a 'README.md' in it.
-5. In the 'Name your file...' box type your folder name, then slash '/' and then 'README.md'.
+3. Press the 'Create new file' button. 
+4. In the 'Name your file...' box type your folder name, then slash '/' and then 'README.md'.
 	* Note the folder name should have no spaces and include the initials of the lab member.
 	* Example: ![Create new folder example](https://github.com/LabGeMEDEP/LabGeMEDEP/blob/master/wiki-files/screenshot_2017-04-20-231120.png)
-6. Complete the form and press the green 'Commit new file' button at the botton of the page.
+5. Complete the form and press the green 'Commit new file' button at the botton of the page.
 
 ## Learn more
 * [[github user manual|https://help.github.com/]]
