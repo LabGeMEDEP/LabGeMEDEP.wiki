@@ -3,6 +3,8 @@
 **Project**: _Link to project page in wiki_   
 **Code**: _Link to file or folder in repository_   
 **License**: [[GNU GPL v.3.0|https://github.com/LabGeMEDEP/LabGeMEDEP/blob/master/LICENSE]]   
+**Language (with version)**:   
+**Dependencies**:   
 
 
 ## Description
