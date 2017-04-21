@@ -12,7 +12,6 @@
 ### Model and methodology
 
 ## Related code
-**Wiki project**: _Link to project page in wiki_   
 **Code in project**:   
 * _Links to specific pieces of code_   
 * _Links to specific pieces of code_   
