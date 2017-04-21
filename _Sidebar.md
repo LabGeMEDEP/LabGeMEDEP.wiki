@@ -3,3 +3,4 @@
 [[Project List|Project List]]   
 [[Resources|Resources]]   
 [[HOWTO|HOWTO]]   
+    + [[Formats|Formats]]
