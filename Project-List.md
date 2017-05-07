@@ -1,1 +1,5 @@
+* [[ Genetic-hormonal network model of the root apical meristem of A. thaliana| Genetic-hormonal network model of the root apical meristem of A. thaliana]]
+* [[Propiedades subyacentes a la troncalidad|Propiedades subyacentes a la troncalidad]]
 * [[CD4+ T cell differentiation and plasticity|CD4+ T cell]]
+* [[Curso: Biología de Sistemas 2016|Curso: Biología de Sistemas 2016]]
+    * [[BoolNet2Continuous|https://github.com/LabGeMEDEP/LabGeMEDEP/wiki/BoolNet2Continuous]]
