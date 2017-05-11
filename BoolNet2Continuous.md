@@ -6,7 +6,7 @@
 **Code**: [[BoolNet2Continuous|https://github.com/LabGeMEDEP/LabGeMEDEP/tree/master/CursoBiologiaSistemas2016/BoolNet2Continuous]]   
 **License**: [[GNU GPL v.3.0|https://github.com/LabGeMEDEP/LabGeMEDEP/blob/master/LICENSE]]   
 **Language (with version)**: R 3.2.3   
-**Dependencies**: Perl v5.24.0   
+**Dependencies**: Perl v5.24.0, deSolve (R library)   
 
 
 ## Description
@@ -14,11 +14,9 @@ Translate a Boolean model into a system of ODEs. For each Boolean variable in th
 
 ### Inputs 
 a) Net (file). A text plain file containing the variables and their respective Boolean functions in the format o BoolNet.  
-b) eq (character string). A string specifying the equations employed to described the rate of change. Values: CarlosVillarreal or LuisMendoza. Default: LuisMendoza  
-c) logic (character string). A string specifying the fuzzy logic to create fuzzy logic functions for the variables in the model. Values: Fuzzy (i.e. Zadeeh) or Probabilistic. Default: Fuzzy [Cambiar el nombre de los parámetros. Dado que ambos son fuzzy es confuso.]  
-d) mode (character string). Values: Deterministic. [Eliminar en la revisión]  
-**Próximas opciones**  
-e) sep = ",  
+b) eq (character string). A string specifying the equations employed to described the rate of change. Values: Villarreal or SQUAD. Default: SQUAD  
+c) logic (character string). A string specifying the fuzzy logic to create fuzzy logic functions for the variables in the model. Values: Zadeh or Probabilistic. Default: Zadeh.  
+d) sep (character). A character specifying the separator between targets and factors as employed in the BoolNet format. Default: ',' (comma).  
 
 ### Outputs
 A function containing a system of ODEs being able to be simulated using odeSolve R package.
