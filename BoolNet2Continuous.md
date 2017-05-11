@@ -2,7 +2,7 @@
 **Advisor**: Dra. Mariana Benitez Keinrad  
 **Laboratory**: Laboratorio Nacional de Ciencias de la Sostenibilidad (Lancis)   
 **Short description (80 characters)**: Translate a Boolean model into a system of ODEs   
-**Project**: [[Curso: Biología de Sistemas 2016|Curso: Biología de Sistemas 2016]]   
+**Project**: [[Curso: Biología de Sistemas 2017-1|Curso: Biología de Sistemas 2017-1]]   
 **Code**: [[BoolNet2Continuous|https://github.com/LabGeMEDEP/LabGeMEDEP/tree/master/CursoBiologiaSistemas2016/BoolNet2Continuous]]   
 **License**: [[GNU GPL v.3.0|https://github.com/LabGeMEDEP/LabGeMEDEP/blob/master/LICENSE]]   
 **Language (with version)**: R 3.2.3   
